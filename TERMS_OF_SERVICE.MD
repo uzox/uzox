@@ -1,6 +1,6 @@
 # Terms of Service
 
-Last updated: November 17, 2026
+Last updated: December 13, 2026
 
 These Terms of Service ("Terms") govern your access to and use of the Uzox Discord application, website, dashboard, support channels, premium features, and related services (the "Service").
 
@@ -32,11 +32,19 @@ You agree not to use the Service to do anything unlawful, harmful, deceptive, ab
 
 The Service may process commands, links, metadata, files, settings, or other content provided by users or third-party services. We do not claim ownership of content you own.
 
-Links and names from services such as YouTube, Spotify, SoundCloud, and Apple Music are used only to identify the music you ask for. Uzox is not affiliated with, endorsed by, or sponsored by those services.
+Links and names from services such as YouTube, Spotify, Apple Music, Deezer, and Tidal are used only to identify the music you ask for. Uzox is not affiliated with, endorsed by, or sponsored by those services.
 
 You remain solely responsible for the content, materials, sources, services, and requests you use with the Service. We may refuse, remove, limit, block, disable, or report content, requests, servers, users, or usage that we believe may violate these Terms, applicable law, platform rules, third-party rights, or the safe operation of the Service.
 
 The Service does not guarantee that any content, feature, source, integration, or third-party service will be available, accurate, uninterrupted, lawful for your use, or suitable for your purpose.
+
+## YouTube
+
+Uzox uses YouTube API Services to read public information, such as the title and channel, of YouTube links you share with the Service. By sharing a YouTube link with the Service, you agree to be bound by the [YouTube Terms of Service](https://www.youtube.com/t/terms). Google's handling of that information is described in the [Google Privacy Policy](https://policies.google.com/privacy).
+
+Native YouTube playback is not supported. Uzox does not stream, download, or play audio or video from YouTube. When you share a YouTube link, Uzox looks for the same song from other music sources and plays that instead, so the result may not exactly match the video, and some YouTube links may not be found.
+
+Uzox is not affiliated with, endorsed by, or sponsored by YouTube or Google. YouTube is a trademark of Google LLC.
 
 ## Paid Features
 

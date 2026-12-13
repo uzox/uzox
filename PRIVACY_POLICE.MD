@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: November 8, 2026
+Last updated: December 13, 2026
 
 This Privacy Policy explains how Uzox ("Uzox", "we", "us", or "our") handles information when you add, access, or use the Uzox Discord application, website, dashboard, support channels, premium features, or related services (the "Service").
 
@@ -64,7 +64,7 @@ Where data protection law such as the GDPR applies, we rely on:
 
 ## Sharing Information
 
-We use these service providers to run the Service: Discord (platform), Hetzner (hosting), Cloudflare (network and access protection), Lemon Squeezy (payments), Spotify (when you connect it), and top.gg (votes).
+We use these service providers to run the Service: Discord (platform), Hetzner (hosting), Cloudflare (network and access protection), Lemon Squeezy (payments), Spotify (when you connect it), Google (YouTube API Services, when you share a YouTube link), and top.gg (votes).
 
 
 We may share information:
@@ -106,9 +106,17 @@ The Service is not directed to people under the minimum age required to use Disc
 
 The Service may interact with Discord and other third-party services. Their own terms and privacy policies apply to their services. We are not responsible for third-party services, content, policies, or practices.
 
+### YouTube API Services
+
+Uzox uses YouTube API Services. When you share a YouTube link, Uzox asks YouTube API Services for public information about that video, such as its title and channel, so it can find the same song from other music sources. Uzox does not ask you to sign in with Google and does not access your YouTube or Google account.
+
+We use this public video information only to find the song you asked for. We keep it only briefly to avoid repeated lookups, and we do not sell it or use it for advertising.
+
+Use of YouTube API Services is subject to the [YouTube Terms of Service](https://www.youtube.com/t/terms) and the [Google Privacy Policy](https://policies.google.com/privacy).
+
 ## International Processing
 
-Our servers are hosted mainly in the European Union. Some service providers, such as Discord, Cloudflare, and Lemon Squeezy, may process information in other countries, including the United States. Where the GDPR applies, those transfers rely on safeguards such as the European Commission's standard contractual clauses or adequacy decisions.
+Our servers are hosted mainly in the European Union. Some service providers, such as Discord, Cloudflare, Lemon Squeezy, and Google, may process information in other countries, including the United States. Where the GDPR applies, those transfers rely on safeguards such as the European Commission's standard contractual clauses or adequacy decisions.
 
 ## Changes
 
